@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Pose 1",
+    "description": "Right arm raised high, left arm low, wide bent-knee stance",
+    "difficulty": 3,
+    "angles": {
+      "left_elbow": 153.5,
+      "right_elbow": 127.7,
+      "left_shoulder_abduction": 78.3,
+      "right_shoulder_abduction": 52.9,
+      "left_shoulder_flexion": 163.6,
+      "right_shoulder_flexion": 119.5,
+      "left_hip_flexion": 153.8,
+      "right_hip_flexion": 169.4,
+      "left_knee": 147.4,
+      "right_knee": 160.3,
+      "left_hip_abduction": 89.9,
+      "right_hip_abduction": 73.1
+    }
+  },
+  {
+    "name": "Pose 2",
+    "description": "Spread both arms wide to sides, slight knee bend",
+    "difficulty": 2,
+    "angles": {
+      "left_elbow": 160.8,
+      "right_elbow": 145.2,
+      "left_shoulder_abduction": 127.9,
+      "right_shoulder_abduction": 54.2,
+      "left_shoulder_flexion": 144.0,
+      "right_shoulder_flexion": 128.7,
+      "left_hip_flexion": 145.0,
+      "right_hip_flexion": 123.4,
+      "left_knee": 154.1,
+      "right_knee": 150.2,
+      "left_hip_abduction": 109.1,
+      "right_hip_abduction": 130.6
+    }
+  },
+  {
+    "name": "Pose 3",
+    "description": "Lean forward, right arm stretched high, left arm low, one leg lifted",
+    "difficulty": 3,
+    "angles": {
+      "left_elbow": 142.5,
+      "right_elbow": 149.3,
+      "left_shoulder_abduction": 44.0,
+      "right_shoulder_abduction": 141.5,
+      "left_shoulder_flexion": 146.7,
+      "right_shoulder_flexion": 115.5,
+      "left_hip_flexion": 159.2,
+      "right_hip_flexion": 170.9,
+      "left_knee": 156.4,
+      "right_knee": 150.8,
+      "left_hip_abduction": 81.0,
+      "right_hip_abduction": 90.9
+    }
+  },
+  {
+    "name": "Pose 4",
+    "description": "Right arm pointing straight up, left hand on hip, slight knee bend",
+    "difficulty": 2,
+    "angles": {
+      "left_elbow": 175.7,
+      "right_elbow": 158.7,
+      "left_shoulder_abduction": 99.4,
+      "right_shoulder_abduction": 67.4,
+      "left_shoulder_flexion": 174.6,
+      "right_shoulder_flexion": 136.4,
+      "left_hip_flexion": 152.3,
+      "right_hip_flexion": 162.7,
+      "left_knee": 160.3,
+      "right_knee": 147.9,
+      "left_hip_abduction": 87.4,
+      "right_hip_abduction": 85.4
+    }
+  },
+  {
+    "name": "Pose 5",
+    "description": "Both arms spread wide, one knee raised high, deep wide stance",
+    "difficulty": 3,
+    "angles": {
+      "left_elbow": 178.0,
+      "right_elbow": 162.1,
+      "left_shoulder_abduction": 83.4,
+      "right_shoulder_abduction": 98.8,
+      "left_shoulder_flexion": 169.9,
+      "right_shoulder_flexion": 159.1,
+      "left_hip_flexion": 104.3,
+      "right_hip_flexion": 156.2,
+      "left_knee": 156.2,
+      "right_knee": 128.9,
+      "left_hip_abduction": 120.8,
+      "right_hip_abduction": 104.4
+    }
+  },
+  {
+    "name": "Pose 6",
+    "description": "Short description (what to do): Deep lunge, left arm stretched high, right arm low, torso leaning sideways",
+    "difficulty": 3,
+    "angles": {
+      "left_elbow": 141.9,
+      "right_elbow": 137.0,
+      "left_shoulder_abduction": 128.1,
+      "right_shoulder_abduction": 34.4,
+      "left_shoulder_flexion": 158.3,
+      "right_shoulder_flexion": 126.5,
+      "left_hip_flexion": 124.4,
+      "right_hip_flexion": 155.9,
+      "left_knee": 93.5,
+      "right_knee": 142.3,
+      "left_hip_abduction": 95.0,
+      "right_hip_abduction": 106.2
+    }
+  }
+]
